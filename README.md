@@ -38,7 +38,7 @@ L’interfaccia è sviluppata in **HTML**, **CSS** e **JavaScript puro**, con un
 
 ### 💻 Codice sorgente
 
-📂 **Repository:** [https://github.com/cgiuseppe8786/HeatMapDataVisualization](https://github.com/cgiuseppe8786/HeatMapDataVisualization) 
+📂 **Repository:** [https://github.com/cgiuseppe8786/HeatMapDataVisualization/](https://github.com/cgiuseppe8786/HeatMapDataVisualization/). 
 
 ---
 
