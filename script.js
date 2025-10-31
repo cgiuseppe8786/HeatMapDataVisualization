@@ -142,7 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
             .enter()
             .append("rect")
             .attr("class", "cell")
-            .attr("data-month", (d) => d.month - 1) // FCC vuole 0-11
+            .attr("data-month", (d) => d.month - 1)
             .attr("data-year", (d) => d.year)
             .attr("data-temp", (d) => baseTemp + d.variance)
             .attr("x", (d) => xScale(d.year))
